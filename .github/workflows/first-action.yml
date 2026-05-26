@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print greeting
-        run: echo "hi"
+        run: |
+          echo "hi"
+          echo "line 2"
       - name: Print bye
         run: echo "bye"
